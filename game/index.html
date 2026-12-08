@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Senja Strikers — a five-a-side soccer final</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main id="stadium">
+  <header id="scorebar">
+    <div class="brand"><span class="ball-mark"></span>SENJA STRIKERS</div>
+    <div id="scoreboard" aria-label="Scoreboard">
+      <span class="kit-chip home"></span><span id="home-name">SENJA</span>
+      <strong id="score">0 – 0</strong>
+      <span id="away-name">MERAH</span><span class="kit-chip away"></span>
+      <span id="clock">0'</span>
+    </div>
+    <div id="match-state">KICK-OFF READY</div>
+  </header>
+
+  <section id="pitch-wrap">
+    <canvas id="pitch" width="1120" height="640"></canvas>
+
+    <div id="overlay">
+      <p class="eyebrow">FIVE-A-SIDE · 90 MATCH MINUTES · ONE TROPHY</p>
+      <h1>Senja Strikers</h1>
+      <p class="lede">Shape the move. Pass through the press, sprint into the
+      space, and bend the shot past the keeper before the clock runs out.</p>
+      <div class="controls-grid">
+        <div><kbd>W A S D</kbd><span>move</span></div>
+        <div><kbd>Mouse</kbd><span>aim</span></div>
+        <div><kbd>Click / J</kbd><span>pass</span></div>
+        <div><kbd>E</kbd><span>through ball</span></div>
+        <div><kbd>Hold K</kbd><span>charge shot</span></div>
+        <div><kbd>L</kbd><span>tackle / press</span></div>
+        <div><kbd>Shift</kbd><span>sprint (stamina)</span></div>
+        <div><kbd>Q</kbd><span>switch player</span></div>
+      </div>
+      <button id="kickoff" type="button">Kick off</button>
+      <p class="difficulty">Difficulty
+        <button type="button" data-level="1">Street</button>
+        <button type="button" data-level="2" class="chosen">League</button>
+        <button type="button" data-level="3">Final</button>
+      </p>
+    </div>
+
+    <div id="banner" hidden></div>
+  </section>
+
+  <footer id="hud">
+    <div class="meter"><label>STAMINA</label><div class="track"><i id="stamina-fill"></i></div></div>
+    <div id="commentary">The crowd is on its feet. Senja to kick off.</div>
+    <div class="meter"><label>SHOT</label><div class="track shot"><i id="shot-fill"></i></div></div>
+    <div id="keys">P pause · M sound · R restart</div>
+  </footer>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
